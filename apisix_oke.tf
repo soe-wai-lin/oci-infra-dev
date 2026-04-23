@@ -225,6 +225,10 @@
 #     key = "name"
 #     value = "abdigital-dev-pool-app"
 #   }
+#   initial_node_labels {
+#     key = "nodepool-role"
+#     value = "system"
+#   }
 
 #   # Rolling replacement / safer maintenance behavior.
 #   node_eviction_node_pool_settings {

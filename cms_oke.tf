@@ -142,7 +142,7 @@
 
 #   initial_node_labels {
 #     key = "name"
-#     value = "abdigital-prod-pool-system"
+#     value = "abdigital-dev-pool-system"
 #   }
 
 #   initial_node_labels {
@@ -227,7 +227,7 @@
 
 #   initial_node_labels {
 #     key = "name"
-#     value = "abdigital-prod-pool-app"
+#     value = "abdigital-dev-pool-app"
 #   }
 
 #   # Rolling replacement / safer maintenance behavior.
